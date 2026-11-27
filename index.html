@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Royal Plate | Nigerian Restaurant Demo</title>
+<meta name="description" content="A premium Nigerian restaurant website demonstration by Gabriel Digital Solutions.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#100e0a;color:#f8f1df;font-family:Arial,sans-serif}
+.demo{background:#d5a83c;color:#171109;text-align:center;padding:11px;font-size:12px;font-weight:bold;letter-spacing:1px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;border-bottom:1px solid #40331c}
+.logo{font-family:Georgia,serif;color:#e5bd62;font-size:23px;font-weight:bold}
+.logo small{display:block;font:10px Arial;letter-spacing:4px;text-align:center}
+nav a{color:#eee1c4;text-decoration:none;margin-left:22px;font-size:13px}
+.hero{min-height:590px;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,#100e0a 5%,rgba(16,14,10,.88) 45%,rgba(16,14,10,.15)),url('https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=1500&q=85') center/cover}
+.hero-content{max-width:570px}
+.eyebrow{color:#e5bd62;letter-spacing:4px;font-size:12px;margin-bottom:22px}
+h1{font:clamp(43px,7vw,75px) Georgia,serif;line-height:1.08;margin-bottom:22px}
+h1 span{color:#e5bd62}
+.hero p{color:#d1c7b1;line-height:1.8;margin-bottom:30px}
+.btn{display:inline-block;background:#d5a83c;color:#171109;text-decoration:none;padding:15px 23px;font-weight:bold;border-radius:3px;margin:5px}
+.btn.outline{background:transparent;color:#f8f1df;border:1px solid #d5a83c}
+section{padding:80px 8%}
+.heading{text-align:center;margin-bottom:42px}
+.heading small{color:#d5a83c;letter-spacing:3px}
+.heading h2{font:38px Georgia,serif;margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;height:350px;object-fit:cover;border-radius:5px}
+.about p{color:#c9bea8;line-height:1.9;margin-top:18px}
+.menu{background:#19150e}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
+.food{background:#242017;border:1px solid #45371d;border-radius:5px;overflow:hidden}
+.food img{width:100%;height:190px;object-fit:cover}
+.food-info{padding:18px}
+.food h3{font:21px Georgia,serif}
+.food p{color:#bcb19a;font-size:13px;margin:10px 0}
+.price{color:#e5bd62;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:210px;object-fit:cover;border-radius:4px}
+.order{text-align:center;background:linear-gradient(#100e0a99,#100e0aee),url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85') center/cover}
+.order p{color:#d0c5af;line-height:1.8;margin:20px auto;max-width:550px}
+footer{text-align:center;padding:35px 15px;border-top:1px solid #44351c;color:#b9ad95;font-size:13px;line-height:2}
+footer strong{color:#e5bd62}
+@media(max-width:700px){
+header{padding:18px 5%;flex-wrap:wrap;gap:15px}
+nav{width:100%;display:flex;justify-content:space-between}
+nav a{margin:0;font-size:12px}
+.hero{min-height:520px;padding:55px 6%}
+.about{grid-template-columns:1fr}
+.food-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.food img{height:135px}
+.food-info{padding:12px}
+.food h3{font-size:17px}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.gallery img{height:145px}
+section{padding:60px 6%}
+}
+@media(max-width:380px){.food-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo">⚠ DEMO WEBSITE — FOR DISPLAY ONLY — NOT A REAL RESTAURANT</div>
+
+<header>
+<div class="logo">♛ THE ROYAL PLATE<small>DINING EXPERIENCE</small></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">A TASTE OF NIGERIAN EXCELLENCE</div>
+<h1>Where Every Meal Feels <span>Royal.</span></h1>
+<p>Discover the rich flavours of Nigeria, prepared with passion and served with elegance. Welcome to a dining experience inspired by tradition.</p>
+<a class="btn" href="#menu">EXPLORE OUR MENU</a>
+<a class="btn outline" href="#about">DISCOVER US</a>
+</div>
+</div>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Beautiful food presentation">
+<div>
+<div class="eyebrow">OUR STORY</div>
+<h2 style="font:38px Georgia,serif">A Royal Taste of Nigeria</h2>
+<p>At The Royal Plate, we celebrate the beauty of Nigerian cuisine. From delicious local favourites to carefully prepared special meals, every plate tells a story of flavour, culture and hospitality.</p>
+<p>This is a fictional restaurant concept created to demonstrate what a professional restaurant website can look like.</p>
+</div>
+</div>
+</section>
+
+<section class="menu" id="menu">
+<div class="heading">
+<small>MADE WITH LOVE</small>
+<h2>Explore Our Menu</h2>
+</div>
+<div class="food-grid">
+<div class="food">
+<img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80" alt="Rice meal">
+<div class="food-info"><h3>Jollof Rice & Chicken</h3><p>Classic Nigerian party jollof with chicken.</p><div class="price">₦5,500</div></div>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="Fried rice">
+<div class="food-info"><h3>Fried Rice & Turkey</h3><p>Colourful fried rice with tasty turkey.</p><div class="price">₦7,000</div></div>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Soup">
+<div class="food-info"><h3>Egusi & Pounded Yam</h3><p>Rich traditional soup with soft pounded yam.</p><div class="price">₦6,500</div></div>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=600&q=80" alt="Grilled food">
+<div class="food-info"><h3>Grilled Fish</h3><p>Seasoned grilled fish with spicy sauce.</p><div class="price">₦12,000</div></div>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80" alt="Chicken">
+<div class="food-info"><h3>Spicy Chicken</h3><p>Juicy chicken prepared with special spices.</p><div class="price">₦6,000</div></div>
+</div>
+<div class="food">
+<img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80" alt="Pepper soup">
+<div class="food-info"><h3>Pepper Soup</h3><p>Hot, delicious and full of flavour.</p><div class="price">₦8,000</div></div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="heading"><small>FOOD THAT SPEAKS</small><h2>Our Food Gallery</h2></div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Food gallery">
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Fresh food">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Delicious meal">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Prepared meal">
+<img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80" alt="Soup">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80" alt="Grilled food">
+</div>
+</section>
+
+<section class="order">
+<div class="eyebrow">YOUR TABLE AWAITS</div>
+<h2 style="font:40px Georgia,serif">Ready for a Royal Experience?</h2>
+<p>This is a website demonstration. Ordering and payment services are not active.</p>
+<a class="btn" href="#menu">VIEW SAMPLE MENU</a>
+</section>
+
+<footer>
+<strong>♛ THE ROYAL PLATE</strong><br>
+Fictional restaurant concept · Sample menu and prices<br>
+Website concept by Gabriel Digital Solutions<br>
+<strong>Build. Grow. Stand Out.</strong><br>
+© 2026 — DEMO WEBSITE ONLY
+</footer>
+
+</body>
+</html>
